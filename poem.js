@@ -39,10 +39,6 @@ const poem = `
     For deep inside, beneath the mess,
     We love this chaos—more or less.
 
-    So here's to devs, and every quirk,
-    Who brave the night and make it work.
-    We'll meet again at dawn's first ray,
-    With coffee brewed and bugs to slay.
 `;
 
 console.log(poem);
