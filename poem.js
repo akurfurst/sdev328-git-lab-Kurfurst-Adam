@@ -34,10 +34,6 @@ const poem = `
     The cloud is down? Oh, what fresh hell!
     "Just restart it," we know too well.
 
-    And though we grumble, curse, and sigh,
-    We live to build, to ship, to try.
-    For deep inside, beneath the mess,
-    We love this chaos—more or less.
 
 `;
 
